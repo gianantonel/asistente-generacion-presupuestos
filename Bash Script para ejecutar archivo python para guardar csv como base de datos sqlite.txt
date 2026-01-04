@@ -1,0 +1,1 @@
+python guardar_tabla_como_base_de_datos.py --csv materiales_metalurgica_pesos.csv --db materiales.db

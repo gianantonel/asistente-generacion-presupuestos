@@ -1,0 +1,103 @@
+Material,Tipo,Tamaño,Peso unitario
+Caño estructural,Cuadrado,20x20x1.2 mm,0.623 kg/m
+Caño estructural,Cuadrado,30x30x1.6 mm,1.442 kg/m
+Caño estructural,Cuadrado,30x30x2.0 mm,1.783 kg/m
+Caño estructural,Cuadrado,40x40x2.5 mm,2.410 kg/m
+Caño estructural,Cuadrado,40x40x3.2 mm,3.671 kg/m
+Caño estructural,Cuadrado,60x60x3.2 mm,5.768 kg/m
+Caño estructural,Rectangular,20x40x1.6 mm,1.442 kg/m
+Caño estructural,Rectangular,20x40x2.0 mm,1.783 kg/m
+Caño estructural,Rectangular,30x40x2.0 mm,1.693 kg/m
+Caño estructural,Rectangular,30x40x2.5 mm,2.096 kg/m
+Caño estructural,Redondo,Ø 25.4 x 1.6 mm (calculado),0.939 kg/m
+Caño estructural,Redondo,Ø 38.1 x 2.0 mm (calculado),1.781 kg/m
+Caño estructural,Redondo,Ø 50.8 x 2.5 mm (calculado),2.978 kg/m
+Tubo (conducción),SCH 40 (STD),"1/4""",0.63 kg/m
+Tubo (conducción),SCH 40 (STD),"1/2""",1.27 kg/m
+Tubo (conducción),SCH 40 (STD),"3/4""",1.68 kg/m
+Tubo (conducción),SCH 40 (STD),"1""",2.50 kg/m
+Tubo (conducción),SCH 40 (STD),"1 1/4""",3.38 kg/m
+Tubo (conducción),SCH 40 (STD),"1 1/2""",4.05 kg/m
+Tubo (conducción),SCH 40 (STD),"2""",5.44 kg/m
+Tubo,Uso mecánico,"1/2"" (Øext 21.3) x 2.30 mm",1.08 kg/m
+Tubo,Uso mecánico,"3/4"" (Øext 26.9) x 2.30 mm",1.40 kg/m
+Tubo,Uso mecánico,"1"" (Øext 33.7) x 3.20 mm",2.20 kg/m
+Tubo,Uso mecánico,"1 1/4"" (Øext 42.4) x 3.20 mm",2.82 kg/m
+Tubo,Uso mecánico,"1 1/2"" (Øext 48.3) x 3.20 mm",3.24 kg/m
+Tubo,Uso mecánico,"2"" (Øext 60.3) x 3.20 mm",4.49 kg/m
+Tubo,Uso mecánico,"2 1/2"" (Øext 76.1) x 3.20 mm",5.23 kg/m
+Tubo,Uso mecánico,"3"" (Øext 88.9) x 3.60 mm",6.76 kg/m
+Tubo,Uso mecánico,"4"" (Øext 114.3) x 4.00 mm",10.80 kg/m
+Hierro (construcción),Redondo,Ø 8 mm,0.395 kg/m
+Hierro (construcción),Redondo,Ø 10 mm,0.617 kg/m
+Hierro (construcción),Redondo,Ø 12 mm,0.888 kg/m
+Hierro (construcción),Redondo,Ø 16 mm,1.578 kg/m
+Hierro (construcción),Redondo,Ø 20 mm,2.466 kg/m
+Hierro (construcción),Redondo,Ø 25 mm,3.853 kg/m
+Hierro (construcción),Redondo,Ø 32 mm,6.313 kg/m
+Hierro macizo,Redondo,Ø 6.4 mm,0.248 kg/m
+Hierro macizo,Redondo,Ø 12.7 mm,0.994 kg/m
+Hierro macizo,Redondo,Ø 25.4 mm,3.978 kg/m
+Hierro macizo,Redondo,Ø 38.1 mm,8.950 kg/m
+Hierro macizo,Redondo,Ø 50.8 mm,15.910 kg/m
+Hierro macizo,Cuadrado,6.4 x 6.4 mm,0.315 kg/m
+Hierro macizo,Cuadrado,12.7 x 12.7 mm,1.266 kg/m
+Hierro macizo,Cuadrado,25.4 x 25.4 mm,5.065 kg/m
+Hierro macizo,Cuadrado,38.1 x 38.1 mm,11.395 kg/m
+Planchuela,Laminada (calculado),"25.4 x 6.4 mm (1"" x 1/4"")",1.276 kg/m
+Planchuela,Laminada (calculado),"25.4 x 12.7 mm (1"" x 1/2"")",2.532 kg/m
+Planchuela,Laminada (calculado),"38.1 x 6.4 mm (1 1/2"" x 1/4"")",1.914 kg/m
+Planchuela,Laminada (calculado),"50.8 x 6.4 mm (2"" x 1/4"")",2.552 kg/m
+Planchuela,Laminada (calculado),"63.5 x 6.4 mm (2 1/2"" x 1/4"")",3.190 kg/m
+Perfil estructural,UPN,UPN 80,5.95 kg/m
+Perfil estructural,UPN,UPN 100,8.32 kg/m
+Perfil estructural,UPN,UPN 120,11.15 kg/m
+Perfil estructural,UPN,UPN 140,14.37 kg/m
+Perfil estructural,UPN,UPN 160,17.90 kg/m
+Perfil estructural,UPN,UPN 180,21.90 kg/m
+Perfil estructural,UPN,UPN 200,26.30 kg/m
+Perfil estructural,UPN,UPN 220,31.09 kg/m
+Perfil estructural,UPN,UPN 240,36.19 kg/m
+Perfil estructural,UPN,UPN 300,54.20 kg/m
+Perfil estructural,IPN,IPN 100,20.40 kg/m
+Perfil estructural,IPN,IPN 120,26.70 kg/m
+Perfil estructural,IPN,IPN 140,33.70 kg/m
+Perfil estructural,IPN,IPN 160,42.60 kg/m
+Perfil estructural,IPN,IPN 180,51.20 kg/m
+Perfil estructural,IPN,IPN 200,61.30 kg/m
+Perfil estructural,IPN,IPN 220,71.50 kg/m
+Perfil estructural,IPN,IPN 240,83.20 kg/m
+Perfil estructural,IPN,IPN 300,117.00 kg/m
+Perfil estructural,IPE,IPE 80,6.00 kg/m
+Perfil estructural,IPE,IPE 100,8.10 kg/m
+Perfil estructural,IPE,IPE 120,10.40 kg/m
+Perfil estructural,IPE,IPE 160,15.80 kg/m
+Perfil estructural,IPE,IPE 200,22.40 kg/m
+Perfil estructural,IPE,IPE 240,30.70 kg/m
+Perfil estructural,IPE,IPE 300,41.20 kg/m
+Perfil estructural,IPE,IPE 400,66.30 kg/m
+Perfil estructural,IPE,IPE 500,90.70 kg/m
+Perfil estructural,IPE,IPE 600,122.00 kg/m
+Perfil estructural,HEB,"4"" (altura)",11.46 kg/m
+Perfil estructural,HEB,"5"" (altura)",14.80 kg/m
+Perfil estructural,HEB,"7"" (altura)",22.80 kg/m
+Perfil estructural,HEB,"8"" (altura)",27.40 kg/m
+Perfil estructural,HEB,"10"" (altura)",37.80 kg/m
+Perfil estructural,Perfil C,C 80×50×15×1.6 mm,2.51 kg/m
+Perfil estructural,Perfil C,C 80×50×15×2.0 mm,3.09 kg/m
+Perfil estructural,Perfil C,C 80×50×20×3.2 mm,5.00 kg/m
+Perfil estructural,Perfil C,C 120×50×20×3.2 mm,6.00 kg/m
+Chapa,Laminada en caliente,Espesor 1.60 mm (peso por m²),12.60 kg/m²
+Chapa,Laminada en caliente,Espesor 2.00 mm (peso por m²),15.84 kg/m²
+Chapa,Laminada en caliente,Espesor 3.20 mm (peso por m²),25.12 kg/m²
+Chapa,Laminada en caliente,Espesor 4.75 mm (peso por m²),37.70 kg/m²
+Chapa,Laminada en caliente,Espesor 6.35 mm (peso por m²),50.24 kg/m²
+Chapa,Laminada en caliente,Espesor 9.50 mm (peso por m²),75.36 kg/m²
+Chapa,Laminada en caliente,Espesor 12.70 mm (peso por m²),100.50 kg/m²
+Chapa,Laminada en caliente,Espesor 19.05 mm (peso por m²),150.70 kg/m²
+Chapa,Laminada en frío,Calibre 18 → 1.25 mm (peso por m²),9.90 kg/m²
+Chapa,Laminada en frío,Calibre 20 → 0.90 mm (peso por m²),7.12 kg/m²
+Chapa,Laminada en frío,Calibre 22 → 0.70 mm (peso por m²),5.54 kg/m²
+Chapa,Laminada en frío,Calibre 24 → 0.56 mm (peso por m²),4.35 kg/m²
+Chapa,Laminada en frío,Calibre 26 → 0.45 mm (peso por m²),3.56 kg/m²
+Chapa,Laminada en frío,Calibre 30 → 0.30 mm (peso por m²),2.38 kg/m²
